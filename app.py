@@ -2,7 +2,7 @@
 app.py
 ------
 
-Flask application for an AI-based Corruption Detection System.
+Flask application for the Intelligent Transaction Monitoring System.
 
 Main responsibilities:
 - Provide authentication (admin and officer users)

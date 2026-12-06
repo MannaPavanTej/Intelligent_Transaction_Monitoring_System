@@ -1,4 +1,6 @@
-# Corruption Detection System (Flask + Machine Learning)
+# Intelligent Transaction Monitoring System
+
+An AI-based transaction monitoring prototype built with Flask and machine learning.
 
 An AI-based prototype for identifying potentially suspicious transactions in government schemes using **Flask, SQLite, SQLAlchemy, and a Random Forest machine learning model**.
 
@@ -116,7 +118,7 @@ evaluation/
 ## Project Structure
 
 ```text
-CorruptionDetection/
+Intelligent-Transaction-Monitoring-System/
 │
 ├── app.py
 ├── model_training.py
